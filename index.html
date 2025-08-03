@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Utility Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Utility Hub</h1>
+    
+    <div class="tabs">
+      <button onclick="showTool('bmi')">BMI Calculator</button>
+      <button onclick="showTool('age')">Age Calculator</button>
+      <button onclick="showTool('currency')">Currency Converter</button>
+      <button onclick="showTool('unit')">Unit Converter</button>
+      <button onclick="showTool('qr')">QR Generator</button>
+    </div>
+
+    <div class="tool-section">
+      <div id="bmi" class="tool">
+        <h3>BMI Calculator</h3>
+        <input type="number" id="height" placeholder="Height in cm">
+        <input type="number" id="weight" placeholder="Weight in kg">
+        <br><br>
+        <button class= "calculatebtn" onclick="calculateBMI()">Calculate</button>
+        <p id="bmi-result"></p>
+      </div>
+      <div id="age" class="tool hidden">
+        <h3>Age Calculator</h3>
+        <label for="dob">Select your Date of Birth:</label><br><br>
+        <input type="date" id="dob">
+        <br><br>
+        <button class= "calculatebtn" onclick="calculateAge()">Calculate</button>
+        <p id="age-result"></p>
+      </div>
+      <div id="currency" class="tool hidden">
+        <h3>Currency Converter</h3>
+        <input type="number" id="currency-amount" placeholder="Amount">
+        <br><br>
+        <select id="from-currency"></select>
+        <select id="to-currency"></select>
+        <br><br>
+        <button class= "calculatebtn" onclick="convertCurrency()">Convert</button>
+        <p id="currency-result"></p>
+      </div>
+      <div id="unit" class="tool hidden">
+        <h3>Unit Converter</h3>
+        <input type="number" id="unit-input" placeholder="Enter value">
+        <br><br>
+        <select id="unit-type">
+        <option value="cm-in">Centimeter → Inch</option>
+        <option value="in-cm">Inch → Centimeter</option>
+        <option value="kg-lb">Kilogram → Pound</option>
+        <option value="lb-kg">Pound → Kilogram</option>
+        </select>
+        <br><br>
+        <button class= "calculatebtn" onclick="convertUnit()">Convert</button>
+        <p id="unit-result"></p>
+      </div>
+      <div id="qr" class="tool hidden">
+        <h3>QR Code Generator</h3>
+        <input type="text" id="qr-text" placeholder="Enter text or URL">
+        <br><br>
+        <button class= "calculatebtn" onclick="generateQR()">Generate QR Code</button>
+        <br><br>
+        <div id="qr-output"></div>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>Designed & Developed by <strong>Daipayan Kumar</strong> | © 2025</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
